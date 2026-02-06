@@ -34,7 +34,7 @@
                     {{ $post->title }}
                 </h1>
                 <div class="flex items-center text-gray-400 text-sm gap-4">
-                    <span>Oleh: Tabitha Martha Agustine Panjaitan, S.Kom.</span>
+                    <span>Oleh: Markus, S.Kom.</span>
                     <span>•</span>
                     <span>{{ $post->published_at ? \Carbon\Carbon::parse($post->published_at)->format('d M Y') : $post->created_at->format('d M Y') }}</span>
                 </div>
